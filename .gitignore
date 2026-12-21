@@ -8,7 +8,6 @@ build/
 model/
 runs/
 *.log
-.agent-collab/
 .claude/
 .codex/
 .curl-home/

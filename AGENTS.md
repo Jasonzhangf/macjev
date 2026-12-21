@@ -83,9 +83,6 @@ contracts.
 - Review blocks concrete quality, safety, contract and material structural
   regressions. Optional simplification is advisory. Reuse valid evidence when
   relevant inputs are unchanged; rerun affected checks on drift.
-- Keep Collab automatic for multi-worker identity, communication and task/file
-  ownership. Check conflicts before shared writes. Failure blocks dependent
-  collaboration, not independent isolated work or quality checks.
 - Long tasks and handoffs may save relevant notes; no automatic promotion to
   memory, Skills or rules. Delivery and retained-resource cleanup are separate.
 - Memory stores historical conclusions, source references and retrieval
